@@ -1,1 +1,1 @@
-Welcome to the CausalGPS wiki!
+Welcome to the CausalGPS wiki! This page includes mainly developer documentation, although it can be helpful for interested users.  Users can refer to [CausalGPS page](https://fasrc.github.io/CausalGPS/). 
