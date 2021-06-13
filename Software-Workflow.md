@@ -15,4 +15,7 @@ In all of these flowcharts, we use the following symbols.
 </p>
 
 
+List of functions:
+
 - [[estimate_gps]]
+- [[gen_pseudo_pop]]
