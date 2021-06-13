@@ -3,7 +3,7 @@ The CausalGPS package has three main components: estimating GPS values, compilin
 <p align="center">
 <img src="figures/png/three_blocks.png"
      alt="Three categories of the package"
-     width="800px">
+     width="600px">
 </p>
 
 In all of these flowcharts, we use the following symbols. 
@@ -11,8 +11,8 @@ In all of these flowcharts, we use the following symbols.
 <p align="center">
 <img src="figures/png/flowchart_symbols.png"
      alt="flowchart symbols"
-     width="800px">
+     width="600px">
 </p>
 
 
-- [estimate_gps](estimate_gps.md)
+- [[estimate_gps]]
