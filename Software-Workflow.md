@@ -1,0 +1,1 @@
+The CausalGPS package has three main components: estimating GPS values, compiling pseudo population, and outcome models. In this wiki page, we present functions of each categories and data flow. 
