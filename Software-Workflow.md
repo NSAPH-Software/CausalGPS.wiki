@@ -3,5 +3,5 @@ The CausalGPS package has three main components: estimating GPS values, compilin
 <p align="center">
 <img src="figures/png/three_blocks.png"
      alt="Three categories of the package"
-     width="400px">
+     width="800px">
 </p>
