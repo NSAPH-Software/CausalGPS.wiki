@@ -4,7 +4,7 @@ This function estimates GPS using parametric and non-parametric approaches. User
 
 <p align="center">
 <img src="figures/png/estimate_gps_workflow.png"
-     alt="flowchart symbols"
+     alt="estimate gps workflow"
      width="600px">
 </p>
 
