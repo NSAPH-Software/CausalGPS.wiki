@@ -8,3 +8,8 @@ This function generates pseudo population. Users can [read here](https://fasrc.g
      width="600px">
 </p>
 
+<p align="center">
+<img src="figures/png/gen_pseudo_pop_all_functions.png"
+     alt="generate pseudo poulation workflow"
+     width="600px">
+</p>
