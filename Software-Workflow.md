@@ -19,3 +19,4 @@ List of functions:
 
 - [[estimate_gps]]
 - [[gen_pseudo_pop]]
+- [[compile_pseudo_pop]]
